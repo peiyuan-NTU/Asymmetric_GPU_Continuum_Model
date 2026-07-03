@@ -1,0 +1,33 @@
+HOST=hpc-cgq-a012
+--- /home/cuip0001/ttgfit visible? ---
+correct_geom.npz
+diag.sh
+openmx.Band
+--- /data/peiyuan? ---
+ls: cannot access '/data/peiyuan': No such file or directory
+--- anaconda modules ---
+anaconda3/2023-nogpu            matlab/R2022-u10                       
+anaconda2025/2025               matlab/R2022b-u5                       
+anaconda2025/2025-gpu           matlab/R2023b-u9                       
+--- load anaconda2025/2025 ---
+Anaconda 2025 python3 module loaded.
+
+Please run the following commands (include the quote): eval "$(/usr/local/anaconda2025/bin/conda shell.bash hook)"
+/home/cuip0001/software/miniconda3/bin/python
+ana2025 1.26.4 1.15.3
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+			Resource Usage on 2026-06-13 01:56:06.750869:
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+	JobId: 3605808.hpc-pbs-sched1
+	Project: _pbs_project_default
+	Exit Status: 0
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+	NCPUs: Requested(1), Used(1)
+	CPU Time Used: 00:00:03
+	Memory: Requested(None), Used(0kb)
+	Vmem Used: 0kb
+	Walltime: Requested(00:05:00), Used(00:00:07)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+	Execution Nodes Used: (hpc-cgq-a012:ncpus=1)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+	No GPU-related information available for this job.

@@ -1,0 +1,31 @@
+tree built
+eps_pz=-5.8603
+  src0 0/50 lookups=30 collected=30 2s
+  src0 10/50 lookups=368 collected=302 15s
+  src0 20/50 lookups=676 collected=579 29s
+  src0 30/50 lookups=1007 collected=879 44s
+  src0 40/50 lookups=1334 collected=1170 57s
+  src1 0/50 lookups=1692 collected=1499 73s
+  src1 10/50 lookups=2438 collected=2064 102s
+  src1 20/50 lookups=3017 collected=2608 128s
+  src1 30/50 lookups=3673 collected=3155 155s
+  src1 40/50 lookups=4428 collected=3753 186s
+DONE 4271 211s
+
+L0-L1: n=2845  |H|max=1021meV
+  dxy3.00: H=  +78.2 S=-0.00325 -E_D*S=  -19.0 t_eff=  +59.1meV n=166
+  dxy3.25: H=  +52.3 S=-0.00189 -E_D*S=  -11.1 t_eff=  +41.3meV n=213
+  dxy3.50: H=  +33.3 S=-0.00099 -E_D*S=   -5.8 t_eff=  +27.5meV n=190
+  dxy3.75: H=  +19.5 S=-0.00046 -E_D*S=   -2.7 t_eff=  +16.8meV n=233
+  dxy4.00: H=  +11.5 S=-0.00019 -E_D*S=   -1.1 t_eff=  +10.4meV n=242
+  dxy4.25: H=   +6.1 S=-0.00007 -E_D*S=   -0.4 t_eff=   +5.7meV n=221
+  dxy4.50: H=   +2.7 S=-0.00002 -E_D*S=   -0.1 t_eff=   +2.6meV n=251
+
+L1-L2: n=1426  |H|max=1021meV
+  dxy3.00: H=  +77.3 S=-0.00321 -E_D*S=  -18.8 t_eff=  +58.5meV n=103
+  dxy3.25: H=  +52.4 S=-0.00189 -E_D*S=  -11.1 t_eff=  +41.3meV n=108
+  dxy3.50: H=  +33.9 S=-0.00102 -E_D*S=   -6.0 t_eff=  +27.9meV n=79
+  dxy3.75: H=  +19.9 S=-0.00047 -E_D*S=   -2.8 t_eff=  +17.1meV n=112
+  dxy4.00: H=  +11.8 S=-0.00020 -E_D*S=   -1.2 t_eff=  +10.6meV n=114
+  dxy4.25: H=   +6.2 S=-0.00007 -E_D*S=   -0.4 t_eff=   +5.8meV n=120
+  dxy4.50: H=   +2.9 S=-0.00002 -E_D*S=   -0.1 t_eff=   +2.8meV n=134
